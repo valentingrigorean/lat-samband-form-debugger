@@ -1,0 +1,1044 @@
+{
+  "common": {
+    "error_server": "Error connecting to server",
+    "unknown_error": "Unknown error",
+    "generic_error": "Something went wrong Please try again later",
+    "invalid_form": "Invalid form",
+    "invalid_form_description": "Please check the form and try again",
+    "error": "Error",
+    "success": "Success",
+    "saved": "Saved",
+    "submitted": "Submitted",
+    "retry": "Try again",
+    "cancel": "Cancel",
+    "clear": "Clear",
+    "save": "Save",
+    "send": "Send",
+    "reset": "Reset",
+    "close": "Close",
+    "done": "Done",
+    "back": "Back",
+    "info": "Info",
+    "ok": "OK",
+    "yes": "Yes",
+    "no": "No",
+    "all": "All",
+    "other": "Other",
+    "continue": "Continue",
+    "edit": "Edit",
+    "filter": "Filter",
+    "submit": "Submit",
+    "remove": "Remove",
+    "search": "Search",
+    "search_contacts": "Search contacts",
+    "delete": "Delete",
+    "revert": "Revert",
+    "give_feedback": "Give Feedback",
+    "pilot": "Pilot",
+    "hcm": "HCM",
+    "doctor": "Doctor",
+    "form_required_field": "{} is required",
+    "warning": "Warning",
+    "accessibility": {
+      "feedback": "Send feedback",
+      "back": "Back",
+      "back_to": "Back to {0}",
+      "call_contact": "Call {0}",
+      "message_contact": "Message {0}",
+      "call_number": "Call {0}",
+      "message_number": "Message {0}"
+    }
+  },
+  "coordinate_service": {
+    "degrees": "degrees",
+    "minutes": "minutes",
+    "minute": "m",
+    "seconds": "seconds",
+    "second": "s",
+    "hour": "h",
+    "day": "d",
+    "north": "north",
+    "south": "south",
+    "east": "east",
+    "west": "west"
+  },
+  "auth": {
+    "login_button": "Login",
+    "support_email": "Send email to support.",
+    "register_error": "An error occurred during registering.",
+    "login": {
+      "user_hint": "My mobile number or username",
+      "info": "You have to be registered with Norwegian Air Ambulance to be able to use this app. Prefix your number with your country code if your number is not Norwegian."
+    },
+    "verification": {
+      "phone": "Phone number",
+      "info": "Remember the country code if you don’t have a Norwegian mobile number."
+    },
+    "code": {
+      "pin": "Received PIN",
+      "password": "Password",
+      "info": "If you don't receive an SMS with a PIN in one minute, please contact support."
+    }
+  },
+  "home": {
+    "title": "Home",
+    "synchronizing": "Synchronizing",
+    "include_partner": "Include partner",
+    "cause": "Cause",
+    "change_crew": "Change crew",
+    "on": "ON",
+    "off": "OFF",
+    "bad_user_dialog": {
+      "title": "User account not valid",
+      "message": "Your profile is not valid. If you feel this is not correct, please contact system administrator."
+    },
+    "category": {
+      "address_book": "Contacts",
+      "tracking": "Tracking",
+      "group_message": "Group Message",
+      "erp": "ERP",
+      "nolas": "NOLAS",
+      "health_channels": "Health Channels",
+      "roster_status": "Status",
+      "roster_list": "Roster List",
+      "duty_schedule": "Duty Schedule",
+      "duty_time_history": "Duty Time History",
+      "local_alert": "Local Alert",
+      "local_alert_summary": "Local Alert Summary",
+      "duty_log": "Duty Log",
+      "rejected_assignment": "Rejected Assignment",
+      "ambulance": "Ambulance",
+      "intensive_car": "Intensive Car",
+      "wake_up_call": "Wake-up Call",
+      "mission_registration": "Mission Registration",
+      "registration_dk": "Driving bagvakt",
+      "a2p": "A2P"
+    },
+    "duty_choose_base_dialog": {
+      "title": "Choose base",
+      "message": "Select the base you are assigned to for duty, or choose another one",
+      "choose_base": "Choose base"
+    },
+    "start_duty_picker": {
+      "title": "Take Over or Wait Duty",
+      "message": "Do you want to take over or wait?",
+      "start_duty_option": {
+        "succeed": "Take over",
+        "wait": "Wait",
+        "waited": "Tired of waiting"
+      }
+    },
+    "consultation_dialog": {
+      "title": "Consultation Duty",
+      "message": "Do you want allow consultation duty?"
+    },
+    "room_picker": {
+      "title": "Choose room",
+      "message": "Select the room you are assigned to for duty, or choose another one"
+    },
+    "duty_user_dialog": {
+      "title": "Service User",
+      "message": "Select user for {}"
+    },
+    "duty_options_picker": {
+      "title": "Go off duty",
+      "message": "Do you want to go off ordinary duty or to passive duty?",
+      "special_duty_option": {
+        "can_active_back": "Go to active duty",
+        "can_set_passive": "Go to passive duty",
+        "back_passive": "Go back to passive duty",
+        "change_crew": "Change crew (special!)",
+        "off": "Go off ordinary duty"
+      }
+    },
+    "change_crew_special_dialog": {
+      "title": "Change crew",
+      "message": "Are you sure you want to switch crew (special!)?"
+    },
+    "passive_duty_off_dialog": {
+      "title": "Go off duty",
+      "message": "Choose the reason for going off duty"
+    },
+    "active_duty_options_dialog": {
+      "title_active": "Go on active duty",
+      "title_change_duty": "Change duty",
+      "title_passive": "Go on passive duty"
+    },
+    "duty_bases_picker": {
+      "title": "Choose base"
+    },
+    "accessibility": {
+      "refresh": "Refresh home data",
+      "settings": "Open settings",
+      "page": "Go to page {0} of {1}",
+      "page_current": "Page {0} of {1}, current",
+      "kss_refresh": "Refresh KSS status"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "notifications": "Notifications",
+    "calendar": "Calendar",
+    "calendar_footer": "Settings for local calendar",
+    "no_calendar_selected": "No calendar selected",
+    "synchronize_calendar_startup": "Synchronize",
+    "delete_calendar_events": "Delete events",
+    "version": "Version {}",
+    "logout": "Logout",
+    "sleep_registration": "Sleep Registration",
+    "test_server": "Test Server",
+    "contacts": "Contacts",
+    "contacts_footer": "Settings for local contacts",
+    "logout_dialog": {
+      "title": "Logout",
+      "message": "Are you sure you want to log out? All local data will be deleted."
+    },
+    "developer_mode_dialog": {
+      "title": "Developer Mode",
+      "message": "Enter the password to enable developer mode.",
+      "hint": "Password"
+    },
+    "change_user_id_dialog": {
+      "title": "Switch user",
+      "message": "Enter the new user ID to switch accounts."
+    },
+    "delete_calendar_events_dialog": {
+      "title": "Delete calendar events",
+      "message": "Are you sure you want to delete all calendar events?"
+    },
+    "calendar_permission_dialog": {
+      "title": "Calendar permission",
+      "message": "You have to allow access to the calendar to use this feature.",
+      "open_settings": "Open settings"
+    },
+    "user_settings": {
+      "system_sms": "Critical system alerts via SMS",
+      "extra_duty": "Extra preparedness",
+      "frms": "Use sleep mat",
+      "sleep_registration": "Use sleep registration",
+      "frms_room": "Questions on startup",
+      "sync_calendar": "Synchronize",
+      "sync_contacts": "Synchronize"
+    }
+  },
+  "settings_page": {
+    "accessibility": {
+      "content_label": "Settings list"
+    }
+  },
+  "security": {
+    "threats_detected": "{} security threats detected",
+    "threats_title": "Security Threats",
+    "detected_threats": "Detected Threats",
+    "detected_malware": "Detected Malware",
+    "threat": {
+      "hooks": "Runtime application manipulation detected",
+      "debug": "Application is running in debug mode",
+      "simulator": "Application is running on an emulator or simulator",
+      "appIntegrity": "Application integrity has been compromised",
+      "obfuscationIssues": "Code obfuscation has been tampered with",
+      "deviceBinding": "Device binding security check failed",
+      "unofficialStore": "Application installed from unofficial source",
+      "privilegedAccess": "Device has privileged access (root/jailbreak)",
+      "secureHardwareNotAvailable": "Secure hardware features not available",
+      "systemVPN": "System-wide VPN detected",
+      "devMode": "Device is in developer mode",
+      "adbEnabled": "Android Debug Bridge is enabled",
+      "screenshot": "Screenshot attempt detected",
+      "screenRecording": "Screen recording attempt detected",
+      "passcode": "Device passcode/biometric security not set",
+      "deviceId": "Device ID security check failed"
+    }
+  },
+  "missions": {
+    "title": "Mission Registration",
+    "mission": "Mission",
+    "base": "Base",
+    "alarm": "Alarm",
+    "location": "Coordinates",
+    "location_title": "Move Place",
+    "location_override_place": "Override place?",
+    "aircraft": "Aircraft id",
+    "vehicle": "Vehicle Id",
+    "amis": "Amis",
+    "place": "Place",
+    "start_time": "Start",
+    "end_time": "End",
+    "sar_hrs": "HRS",
+    "sar_hrs_description": "Assignment with HRS number",
+    "sar_primary": "Primary",
+    "sar_primary_description": "One or more criteria (below):\n-Rescue technical competence is used in (documented in comments) the execution of the assignment\n-Completed water/ground/air search, rescue technical access, securing and/or evacuation",
+    "requested_by": "Requester",
+    "accuracy": "Mission Position",
+    "rescue_number": "Rescue number",
+    "update_car": "Updates the mission to a car mission?",
+    "update_car_title": "Car Mission Update",
+    "new_vehicle_label": "New vehicle: ",
+    "current_vehicle_label": "Current vehicle: ",
+    "type": "Mission type",
+    "new_mission": "New mission",
+    "unregistered": "Unregistered",
+    "data_provided_by_nolas": "Data from NOLAS",
+    "flight_time": "Flight time",
+    "mission_type": {
+      "primary": "Primary",
+      "secondary": "Secondary",
+      "hrs": "HRS",
+      "training": "Training"
+    },
+    "secondary_mission_type": {
+      "transfer": "Transfer",
+      "reversal": "Reversal"
+    },
+    "accuracy_type": {
+      "exact": "Exact",
+      "unsure": "Unsure",
+      "moving": "Moving"
+    },
+    "low_response_warning": "The response time is longer than 15 minutes. Do you want to continue?",
+    "mission_duration_warning": "The mission duration is longer than 6 hours. Do you want to continue?",
+    "delete_dialog": {
+      "title": "Delete mission?",
+      "message": "The mission will no longer be available for registration"
+    },
+    "form_report_status": {
+      "local_draft": "Local draft",
+      "draft": "Draft",
+      "rejected": "Rejected",
+      "submitted": "Submitted",
+      "finished": "Finished",
+      "deleted": "Deleted"
+    },
+    "form_report_failed_to_delete": "Failed to delete the report.\nPlease try again.",
+    "form_report_delete_confirmation": "Are you sure you want to delete this registration?",
+    "form_report_revert_confirmation": "Do you want to delete latest changes and revert to latest saved version?",
+    "form_report_deleted": "Registration deleted",
+    "filter": {
+      "draft": "In Progress",
+      "finished": "Finished",
+      "unregistered": "Unregistered"
+    },
+    "possible_missions_picker": {
+      "title": "Possible HRS mission",
+      "possible_mission_type": {
+        "hrs": "Change to HRS",
+        "primary": "Keep as Primary"
+      }
+    },
+    "vehicle_selection": {
+      "title": "Select Vehicle",
+      "message": "Choose a vehicle for this car mission:",
+      "change_car": "Change Car",
+      "continue_with_default": "Continue with {vehicle}"
+    },
+    "new_vehicle_will_be": "New vehicle: {vehicle}",
+    "change_car": "Change Car",
+    "vehicle_picker": {
+      "title": "Choose Vehicle",
+      "message": "Select from available vehicles:"
+    },
+    "no_vehicles_available": "No vehicles are available for selection."
+  },
+  "mission_registration": {
+    "accessibility": {
+      "results_list": "Mission registrations list",
+      "hcm_list": "Available HCM crew"
+    }
+  },
+  "form": {
+    "report": "Report",
+    "form_missing_mandatory_question": "Missing mandatory questions, please answer to submit the form!",
+    "form_send_error": "Error sending form",
+    "form_not_found": "Form not found",
+    "form_no_permission": "You do not have permission to see this form",
+    "form_save_success": "The Registration is saved on server",
+    "form_send_success": "The Registration is submitted",
+    "remove_record": "Do you want to remove {}?",
+    "cancel_form": "Do you want to cancel the registration?",
+    "close_all": "Close all",
+    "open_all": "Open all",
+    "sum_total": "({} total)",
+    "slider": {
+      "other": "Other"
+    },
+    "patient": {
+      "all_patients": "All patients",
+      "select_patient": "Select patient",
+      "patient_name": "Patient {}",
+      "remove_patient": "Remove patient",
+      "total_patients": "Total patients"
+    },
+    "form_type_picker": {
+      "title": "Register  Mission"
+    },
+    "form_action": {
+      "hkp": "HKP",
+      "car": "CAR",
+      "training": "Training",
+      "update_hcm": "Change HCM",
+      "delete": "Delete"
+    },
+    "accessibility": {
+      "previous_section": "Previous section",
+      "next_section": "Next section",
+      "pick_date_hint": "Pick a date",
+      "pick_time_hint": "Pick a time"
+    }
+  },
+  "report": {
+    "sort_by": "Sort by",
+    "filter": {
+      "answered_and_mandatory_questions": "All questions",
+      "missing_mandatory_question": "Unanswered questions"
+    }
+  },
+  "registration_dk": {
+    "title": "Driving bagvakt",
+    "time_from": "From",
+    "time_to": "To",
+    "base": "Base",
+    "save": "Save",
+    "invalid_time_range": "Start time must be before end time",
+    "invalid_time_end_now": "End time must be before now",
+    "save_success_dialog": {
+      "title": "Saved",
+      "message": "Registration is received"
+    },
+    "accessibility": {
+      "date_field": "{0}, selected {1}"
+    }
+  },
+  "a2p": {
+    "title": "A2P",
+    "crew": "Crew",
+    "abort": "Abort",
+    "start_mission": "Start mission",
+    "no_internet_dialog": {
+      "title": "Missing network",
+      "message": "You can do the registration and post afterwards"
+    },
+    "cancel_mission_dialog": {
+      "title": "Cancel mission",
+      "message": "Are you sure you want to close the mission?"
+    },
+    "mission_already_started_dialog": {
+      "title": "Mission already started",
+      "message": "You are already on a mission. Do you want to continue?"
+    },
+    "mission_submitted_dialog": {
+      "title": "Mission submitted",
+      "message": "The mission has been submitted"
+    },
+    "flight_time_invalid_dialog": {
+      "title": "Flight time invalid",
+      "message": "Flight time must be greater than previous flight step"
+    },
+    "flight_offline_dialog": {
+      "title": "Flight offline",
+      "message": "You are offline. Do you want to send it later?"
+    },
+    "pre_flight": {
+      "title": "Pre-flight",
+      "test_number": "Test number",
+      "scenario_number": "Scenario number",
+      "lift_mechanism": "Lift mechanism",
+      "rescue_bag": "Rescue bag",
+      "aircraft_config": "Aircraft config",
+      "aircraft_weight": "Weight",
+      "aircraft_fuel": "Fuel",
+      "local_QNH": "Local QNH",
+      "flight": "Flight"
+    },
+    "flight": {
+      "title": "Flight",
+      "finish": "Finish",
+      "wind_speed_unit": "Knot",
+      "degree_unit": "Degrees",
+      "target_data": {
+        "title": "Target data",
+        "wind_speed": "Wind speed",
+        "wind_direction": "Wind direction",
+        "heading": "Heading",
+        "outside_air_temperature": "Outside air temperature",
+        "flight_level": "1013 hPa altitude over target",
+        "precipitation": "Precipitation",
+        "visibility": "Visibility",
+        "crab_angle": "Crab angle",
+        "baro_altitude_over_target": "Baro altitude over target"
+      },
+      "rescue_data": {
+        "insertion": "Insertion",
+        "extraction": "Extraction"
+      }
+    },
+    "post_flight": {
+      "title": "Post-flight",
+      "flight_report_number": "Flight report number",
+      "fuel": "Fuel"
+    },
+    "post_flight_debrief": {
+      "title": "Debrief",
+      "entanglement": "Entanglement",
+      "contact": "Contact",
+      "impact": "Impact",
+      "spin": "Spin",
+      "pendulum": "Pendulum",
+      "violent_pickup": "Violent pickup",
+      "static": "Static",
+      "injury": "Injury",
+      "damage_to_wire": "Damage to wire",
+      "damage_to_rope": "Damage to rope",
+      "damage_to_equipment": "Damage to equipment",
+      "hoist_overheat": "Hoist overheat",
+      "polycon_failure": "Polycon failure",
+      "com_failure": "Com failure",
+      "other": "Other",
+      "aletheia_number": "Aletheia number"
+    },
+    "lift_mechanism": {
+      "hoist": "Hoist",
+      "rope": "Rope"
+    },
+    "flight_step": {
+      "take_off": "Take-off",
+      "rope_checklist_start": "Rope checklist start",
+      "rope_checklist_end": "Rope checklist end",
+      "landing1_intermediate_site": "Landing 1 intermediate site",
+      "take_off_intermediate_site": "Take off intermediate site",
+      "wire_out": "Wire out (HHO)",
+      "hcm_airborne": "HCM off ground (RRO)",
+      "hcm_contact_with_patient": "HCM on ground target",
+      "final_extraction": "On final extraction",
+      "hcm_extraction": "HCM off ground target",
+      "hcm_on_skid": "HCM on skid-secured",
+      "landing2_intermediate_site": "Landing 2 intermediate site",
+      "ready_for_take_off_to_hospital": "Pre take-off"
+    },
+    "precipitation": {
+      "none": "None",
+      "light": "Light",
+      "moderate": "Moderate",
+      "heavy": "Heavy",
+      "extreme": "Extreme"
+    },
+    "weather_visibility": {
+      "poor": "0-50m",
+      "limited": "51-200m",
+      "moderate": "201-500m",
+      "good": "501-1000m",
+      "very_good": "1001-2000m",
+      "excellent": ">2000m"
+    },
+    "flight_abort_reason": {
+      "outside_operation_envelope": "Outside operation envelope",
+      "technical_issue": "Technical issue",
+      "weather": "Meteorological conditions",
+      "deemed_too_risky": "Deemed too risky",
+      "other": "Other"
+    },
+    "flight_abort_weather_reason": {
+      "visibility": "Visibility",
+      "precipitation": "Precipitation",
+      "turbulence": "Turbulence"
+    }
+  },
+  "duty": {
+    "tab_calendar": "Calendar",
+    "tab_duty_list": "List",
+    "tab_duty_bases": "Bases",
+    "tab_duty_schedule": "Plan",
+    "available": "Available",
+    "week": "Week",
+    "day": "Day",
+    "period": "Period",
+    "name": "Name",
+    "base": "Base",
+    "duty_type": "Duty Type",
+    "crew": "Crew",
+    "ask_for_vacation": "Ask for vacation",
+    "sync_calendar": "Sync calendar",
+    "failed_cancel": "Failed to cancel duty",
+    "accessibility": {
+      "more_actions": "More duty actions",
+      "toggle_available": "Toggle available duties",
+      "open_filter": "Open base filter",
+      "reset_filters": "Reset filter selections",
+      "calendar_label": "Duty schedule for {0}",
+      "calendar_day_with_duty": "On {0}, {1}",
+      "calendar_day_multiple": "On {0}, {1} duties are scheduled",
+      "calendar_day_without_duty": "On {0}, no duty is scheduled",
+      "calendar_day_unassigned": "Unassigned duty",
+      "no_date_selected": "No date selected"
+    },
+    "base_filter": {
+      "bases": "Bases",
+      "crew_type": "Crew Type",
+      "users": "Users",
+      "base_filter_type": {
+        "all": "All + Free",
+        "free": "Free",
+        "regular": "All"
+      }
+    },
+    "holiday": {
+      "title": "Request holiday",
+      "description": "Enter an explanation of the request before it is sent to the planner.",
+      "accessibility": {
+        "comment_field": "Explain holiday request"
+      }
+    },
+    "change_shift": {
+      "title": "Shift Request",
+      "from": "From",
+      "to": "To",
+      "reason": "Reason",
+      "details": "Details",
+      "trade_partner": "Trade Partner",
+      "week_formatted": "Week {}",
+      "shift": "Shift"
+    },
+    "bid": {
+      "title": "Bid for Shift",
+      "description": "Enter an explanation for the request before it is sent to the planner."
+    },
+    "duty_types": {
+      "regular_duty": "Regular Duty",
+      "extra_duty": "Extra Duty",
+      "extra_duty_48": "Extra Duty 48h",
+      "backup_duty": "Backup Duty",
+      "four_days": "Four Days",
+      "training_days": "Training Days",
+      "extra_backup_duty": "Extra Backup Duty",
+      "instructor_agreement": "Instructor Agreement",
+      "admin_rate": "Admin Rate",
+      "half_rate": "Half Rate",
+      "full_rate": "Full Rate",
+      "service_duty": "Service Duty",
+      "flight_instruction": "Flight Instruction",
+      "rescue_instruction": "Rescue Instruction",
+      "absence": "Absence",
+      "vacation": "Vacation",
+      "on_call_duty": "On-Call Duty"
+    },
+    "duty_actions": {
+      "cancel_change": "Cancel change",
+      "bid": "Ask for duty",
+      "change": "Change",
+      "select_base": "Calendar for {}",
+      "select_user": "Calendar for {}"
+    },
+    "duty_status": {
+      "desired": "Desired",
+      "reported_swap_confirmed": "Reported Swap - Confirmed",
+      "reported_swap_pending": "Report Swap - Pending",
+      "reported_swap_rejected": "Report Swap - Rejected"
+    }
+  },
+  "contacts": {
+    "address_book": {
+      "title": "Contacts",
+      "change_base": "Change Base",
+      "category": "Category",
+      "subcategories": "Subcategories",
+      "filter": "Filter",
+      "base": "Base"
+    },
+    "detail_screen": {
+      "info": "Info",
+      "name": "Name",
+      "landline": "Landline",
+      "mobile": "Mobile",
+      "address": "Address",
+      "email": "Email",
+      "mail": "Mail",
+      "call": "Call",
+      "message": "Message",
+      "edit": "Edit",
+      "photo": "Contact photo & poster",
+      "training": "Training",
+      "hkp_check": "HKP-Check",
+      "checkout": "Checkout",
+      "approve": "Approve",
+      "cancel": "Cancel",
+      "already_approved_training": "is already approved for training. Do you want to re-approve training?",
+      "approve_training": "is not yet approved for training. Do you want to approve training?",
+      "already_approved_checkout": "is already approved for helicopter training. Do you want to re-approve helicopter training?",
+      "approve_checkout": "is not yet approved for helicopter training. Do you want to approve helicopter training?",
+      "share_contact": "Share Contact",
+      "add_to_contacts": "Add to contacts",
+      "select_all_fields": "Select all fields",
+      "deselect_all_fields": "Deselect all fields",
+      "permission_denied": "Contacts permission denied",
+      "contact_added_success": "Contact added successfully",
+      "error_adding_contact": "Error adding contact",
+      "select_field_to_share": "Please select at least one field to share."
+    },
+    "filter_chip": {
+      "all": "All",
+      "health": "Health",
+      "flight_operations": "Flight Operations",
+      "partners": "Collaboration Partners",
+      "bases": "Bases",
+      "employees": "Employees"
+    },
+    "contact_permission_dialog": {
+      "title": "Contacts Permission Required",
+      "message": "This app needs contact permissions to add a contact. Please enable the permission in your device settings.",
+      "open_settings": "Open Settings",
+      "cancel": "Cancel"
+    }
+  },
+  "contacts_page": {
+    "accessibility": {
+      "list_label": "Contacts list"
+    }
+  },
+  "roster_list": {
+    "title": "Roster List",
+    "guard_phone": "Guard phone",
+    "area": "Area",
+    "expand_all": "Expand all",
+    "collapse_all": "Collapse all",
+    "cardinal_filter_button": {
+      "south": "South",
+      "north": "North",
+      "east": "East",
+      "west": "West",
+      "denmark": "Denmark"
+    },
+    "duty_filter_button": {
+      "base": "Base",
+      "tjv": "TJV",
+      "on_call": "On Call",
+      "trn_ferry": "Trn/Ferry",
+      "amk": "AMK"
+    },
+    "accessibility": {
+      "list_label": "Roster list, grouped by base"
+    }
+  },
+  "roster_status": {
+    "duty_to_date": "Duty time so far this year:",
+    "expand": "Expand",
+    "collapse": "Collapse"
+  },
+  "roster_duty_time": {
+    "title": "Roster Duty",
+    "no_data": "No data available",
+    "time": "Time",
+    "duty_24h": "Duty 24h",
+    "duty_72h": "Duty 72h",
+    "flight_24h": "Flight 24h",
+    "flight_48h": "Flight 48h",
+    "flight_7d": "Flight 7d",
+    "flight_30d": "Flight 30d",
+    "predict_24h": "Predict 24h",
+    "accessibility": {
+      "list_label": "Duty history pages"
+    }
+  },
+  "roster_log": {
+    "title": "Roster Log",
+    "hide_filter": "Hide filter",
+    "base": "Base",
+    "all_bases": "All bases",
+    "all_bases_button": "Show all bases",
+    "from_date": "From date",
+    "day": "Day",
+    "show_only_own_assignments": "Show only own assignments",
+    "select_base": "Select base",
+    "select_date": "Select date",
+    "details_screen": {
+      "title": "Roster Log Details"
+    },
+    "mission_screen": {
+      "title": "Roster Log Mission",
+      "crew": "Crew",
+      "mission": "Mission",
+      "helicopter": "Helicopter"
+    },
+    "crew_roles": {
+      "pilot": "Pilot",
+      "rescue_man": "Rescue Man",
+      "doctor": "Doctor"
+    },
+    "accessibility": {
+      "list_label": "Roster entries list",
+      "base_list_label": "Base selection list"
+    }
+  },
+  "tracking": {
+    "title": "Tracking",
+    "category": {
+      "sms_link": "SMS-Link",
+      "hcp_tracking": "NLA Helicopter",
+      "group_tracking": "Tracking Group"
+    }
+  },
+  "hcp_tracking": {
+    "title": "Helicopter Tracking",
+    "hcp_list": "List",
+    "map": "Map",
+    "helicopter": "NLA-Helicopter",
+    "helicopters": "NLA-Helicopters",
+    "loading": "Please wait"
+  },
+  "tracking_helicopter": {
+    "accessibility": {
+      "list": "Helicopter list"
+    }
+  },
+  "sms_link": {
+    "title": "SMS-Link",
+    "info": "Enter mobile number of the person you wish to receive the SMS with the tracking link. The receivers smartphone must allow the use of in-built GPS. Once the receiver has clicked the link, you will be able to read the position on the next screen.",
+    "previous_registration": "Or chose a previous registration",
+    "previous_registrations": "Previous registrations",
+    "no_previous_registrations": "No previous registrations yet",
+    "send_success": "The message has been logged and sent",
+    "enter_mobile_number": "Enter mobile number",
+    "mobile_number": "Mobile number",
+    "send_button": "Send",
+    "accessibility": {
+      "mobile_number_field": "Mobile number"
+    },
+    "registration_details": {
+      "title": "Previous registration",
+      "coordinates": "Coordinates",
+      "map_position": "Map position",
+      "waiting_for_position": "Waiting for position",
+      "name": "Name",
+      "contact": "Contact",
+      "registration_time": "Registration time",
+      "refresh": "Refresh"
+    }
+  },
+  "group_message": {
+    "menu": {
+      "title": "Group Message",
+      "own_department": "Own department",
+      "operational_on_call": "From operative duty",
+      "all_in_department": "All in the department",
+      "all_on_duty": "All on duty",
+      "all_at_bagvakt": "All at bagvakt",
+      "operative": "From Operative",
+      "department": "Department",
+      "area": "Country",
+      "crew": "Crew",
+      "sending_method": "Sending method",
+      "service_duty": "Service duty",
+      "duty_status": "Duty status",
+      "duty": "On",
+      "base": "Base",
+      "bagvakt": "Rearguard",
+      "filtered_group": "Filtered group",
+      "sms_to_service_duty": "SMS to service duty"
+    },
+    "crew": {
+      "all": "All",
+      "hcm": "HCM",
+      "pilot": "Pilot",
+      "doctor": "Doctor"
+    },
+    "duty": {
+      "all": "All",
+      "on": "On",
+      "off": "Off"
+    },
+    "service_duty": {
+      "operational": "Operational guard",
+      "technical": "Technical guard",
+      "rescue": "Rescue guard"
+    },
+    "info": "You have to have mobile data turned on or be connected via Wi-Fi to send group message. You will be the sender and will receive an email with a list of the receipients. Otherwise it is still possible to send an individual SMS via the address book.",
+    "email": "Email",
+    "email_placeholder": "Enter title",
+    "sms": "SMS",
+    "send_button": "Send",
+    "all": "All",
+    "norway": "Norway",
+    "denmark": "Denmark",
+    "all_at": "All at",
+    "all_in": "All in",
+    "sms_success": "Message sent successfully",
+    "sending_error": "Error sending message",
+    "email_success": "Email sent successfully",
+    "email_error": "Error sending email",
+    "accessibility": {
+      "subject_field": "Subject",
+      "message_field": "Message body"
+    }
+  },
+  "group_tracking": {
+    "title": "Group Tracking",
+    "info": "Chose a tracking group to be tracked",
+    "no_group": "No tracking group exists",
+    "notice": "Notice",
+    "notice_message": "This feature is not yet implemented.",
+    "details": {
+      "waiting_coordinates": "Waiting for coordinates",
+      "coordinates_received": "Coordinates received",
+      "waiting_tracking_info": "Waiting for tracking information. Refreshing every 10 seconds",
+      "refresh_button": "Refresh",
+      "show_all_button": "Show all in map"
+    }
+  },
+  "nolas": {
+    "title": "NOLAS",
+    "category": {
+      "my_page": "My Page",
+      "message_center": "Message Center"
+    },
+    "my_page": {
+      "title": "NOLAS MyPage",
+      "section_header": "Due date",
+      "done_button": "Done",
+      "done_dialog_title": "Done training",
+      "register_button": "Register",
+      "no_duties": "No duties available"
+    },
+    "message_center": {
+      "title": "Message center",
+      "details_title": "Message details",
+      "nolas": "NOLAS Message center",
+      "duties": "Duties",
+      "messages": "Messages",
+      "read_and_sign": "Read & sign",
+      "sign": "Sign",
+      "sign_success": "Message successfully signed",
+      "message_sent": "Message sent",
+      "created": "Created",
+      "no_messages": "No messages available",
+      "read": "Read"
+    },
+    "duties_details": {
+      "open_in_browser": "Open in browser",
+      "question": "Are you interested?",
+      "placeholder": "Message to planner",
+      "no": "No",
+      "yes": "Yes",
+      "interested": "Response sent: Interest noted!",
+      "not_interested": "Response sent: Not interested"
+    },
+    "dialog": {
+      "title": "Registered practice",
+      "success": "Duty registered successfully",
+      "fail": "Failed to register duty"
+    }
+  },
+  "nolas_my_page": {
+    "accessibility": {
+      "list_label": "NOLAS My Page list"
+    }
+  },
+  "nolas_message_center": {
+    "accessibility": {
+      "list_label": "Messages list"
+    }
+  },
+  "sleep_log": {
+    "title": "Sleepiness",
+    "predicted_period": "Predicted period",
+    "new_log": "New log",
+    "edit_log": "Edit",
+    "delete_log": "Delete",
+    "merge_title": "Merge",
+    "create": "Create",
+    "kss_scale": "KSS scale",
+    "low_kss": "Low KSS",
+    "moderate_kss": "Moderate KSS",
+    "high_kss": "High KSS",
+    "very_high_kss": "Very high KSS",
+    "hours": "hours",
+    "minutes": "minutes",
+    "and": "and",
+    "future_prediction": "Future prediction",
+    "menu": {
+      "now_description": "KSS\n(now)",
+      "last_sleep_description": "Last sleep period until",
+      "last_sleep_subtitle": "Include future sleep",
+      "last_sleep_updated": "KSS updated at",
+      "2h_description": "KSS\n(+2h)",
+      "4h_description": "KSS\n(+4h)"
+    },
+    "tabs": {
+      "log": "Log",
+      "chart": "Chart",
+      "self_assessment": "Self-assessment",
+      "info": "Info"
+    },
+    "dialog": {
+      "invalid_date_title": "Invalid date",
+      "from_date": "Enter the time you started the sleep period",
+      "from_date_warning": "FROM time must be before TO time",
+      "to_date": "Enter the time you slept at",
+      "to_date_warning": "Sleep period can not be 0 minutes",
+      "overlapped_sleep_period": "Overlapped sleep period",
+      "overlapped_warning": "Has overlapped with:",
+      "change_entry": "Change Period",
+      "delete_entry_title": "Delete log entry",
+      "delete_log_message": "Are you sure you want to delete the sleep log? (This action can not be undone)",
+      "merge_entry": "Merge log entry",
+      "merge_logs": "Are you sure you want to merge the sleep logs? (This action can not be undone in the App)",
+      "duration_12_hours_title": "Long sleep period",
+      "duration_12_hours": "Do you want to save a sleep period greater than 12 h?",
+      "duration_24_hours_title": "Too Long sleep period",
+      "duration_24_hours": "Sleep period is to long, correct the period"
+    },
+    "accessibility": {
+      "back_home": "Back to Home"
+    }
+  },
+  "emergency": {
+    "menu": {
+      "title": "ERP",
+      "warning": "Emergency Warning",
+      "close_base": "Close Base"
+    },
+    "initiate": {
+      "title": "Emergency plan",
+      "no_plan": "No emergency plan initiated",
+      "plan": "Initiate emergency plan",
+      "description": "On the next page, you will give a brief description of the emergency situation. SMS that could be answered will then be sent to emergency staff.",
+      "info_text": "Meet at headquarters within one hour. Answer YES if you can come, answer NO if you can't. If you participate in CMC via Teams answer YES participate via Teams."
+    },
+    "close_base": {
+      "dialog_title": "The whole crew will be taken off duty",
+      "no_duty": "No one on duty",
+      "accessibility": {
+        "location_filter_list": "Filter bases by area",
+        "duty_filter_list": "Filter bases by duty type"
+      }
+    },
+    "initiate_details": {
+      "title": "Implement emergency plan",
+      "description": "Enter emergency situation description",
+      "description_text": "Text added to the end of SMS:",
+      "hint_text": "Enter message",
+      "new_message": "Emergency warning - new message",
+      "new_message_button": "New message",
+      "no_messages": "No messages yet",
+      "unknown_user": "Unknown user",
+      "unknown_group": "Unknown group",
+      "send_title": "Message sent",
+      "send_message": "Message was sent to emergency staff",
+      "send_message_backup_title": "Send to backup",
+      "backup_alert": "Do you want to notify backup personell about the emergency?",
+      "send_message_backup_confirmation": "Message was sent to backup-team.",
+      "send_warning_backup_team": "Send warning to backup team",
+      "emergency_readiness": "Emergency readiness",
+      "messages": "Messages"
+    }
+  },
+  "health_channels": {
+    "title": "Health Channels",
+    "search_municipalities": "Search municipalities",
+    "sort_by_order": "Sort by order",
+    "sort_by_position": "Sort by position",
+    "accessibility": {
+      "back_home": "Back to Home",
+      "open_filter": "Open filter menu",
+      "results_list": "Municipalities and default health channels",
+      "list_item": "{0}. Default channel {1}"
+    }
+  }
+}

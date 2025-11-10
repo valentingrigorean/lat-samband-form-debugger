@@ -1,0 +1,11 @@
+{
+    "name": "Form Visibility Debugger",
+    "short_name": "FormDebugger",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "Debug form visibility issues",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false
+}

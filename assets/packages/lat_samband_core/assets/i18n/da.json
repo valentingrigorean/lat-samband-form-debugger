@@ -1,0 +1,1044 @@
+{
+    "common": {
+        "error_server": "Fejl ved forbindelse til serveren",
+        "unknown_error": "Ukendt fejl",
+        "generic_error": "Noget gik galt. Prøv venligst igen senere",
+        "invalid_form": "Ugyldig formular",
+        "invalid_form_description": "Tjek venligst formularen og prøv igen",
+        "error": "Fejl",
+        "success": "Succes",
+        "saved": "Gem",
+        "submitted": "Indsendt",
+        "retry": "Prøv igen",
+        "cancel": "Annuller",
+        "clear": "Ryd",
+        "save": "Gem",
+        "send": "Send",
+        "reset": "Nulstil",
+        "close": "Luk",
+        "done": "Færdig",
+        "back": "Tilbage",
+        "info": "Info",
+        "ok": "OK",
+        "yes": "Ja",
+        "no": "Nej",
+        "all": "Alle",
+        "other": "Andet",
+        "continue": "Fortsæt",
+        "edit": "Rediger",
+        "filter": "Filter",
+        "submit": "Indsend",
+        "remove": "Fjern",
+        "search": "Søg",
+        "search_contacts": "Søg kontakter",
+        "delete": "Slet",
+        "revert": "Fortryd",
+        "give_feedback": "Giv Feedback",
+        "pilot": "Pilot",
+        "hcm": "HCM",
+        "doctor": "Læge",
+        "form_required_field": "{} er påkrævet",
+        "warning": "Advarsel",
+        "accessibility": {
+            "feedback": "Send feedback",
+            "back": "Tilbage",
+            "back_to": "Tilbage til {0}",
+            "call_contact": "Ring til {0}",
+            "message_contact": "Send besked til {0}",
+            "call_number": "Ring til {0}",
+            "message_number": "Send besked til {0}"
+        }
+    },
+    "coordinate_service": {
+        "degrees": "grader",
+        "minutes": "minutter",
+        "minute": "m",
+        "seconds": "sekunder",
+        "second": "s",
+        "hour": "h",
+        "day": "d",
+        "north": "nord",
+        "south": "sør",
+        "east": "vest",
+        "west": "øst"
+    },
+    "auth": {
+        "login_button": "Log ind",
+        "support_email": "Send en e-mail til support.",
+        "register_error": "Der opstod en fejl under registreringen.",
+        "login": {
+            "user_hint": "Mit mobilnummer eller brugernavn",
+            "info": "Du skal være registreret hos Norsk Luftambulance for at kunne bruge denne app. Foran dit nummer med landekoden, hvis det ikke er et norsk nummer."
+        },
+        "verification": {
+            "phone": "Telefonnummer",
+            "info": "Husk landekoden, hvis du ikke har et norsk mobilnummer."
+        },
+        "code": {
+            "pin": "Modtaget PIN",
+            "password": "Adgangskode",
+            "info": "Hvis du ikke modtager en SMS med en PIN-kode inden for ét minut, bedes du kontakte support."
+        }
+    },
+    "home": {
+        "title": "Hjem",
+        "synchronizing": "Synkroniserer",
+        "include_partner": "Inkluder partner",
+        "cause": "Årsag",
+        "change_crew": "Skift hold",
+        "on": "PÅ",
+        "off": "OFF",
+        "bad_user_dialog": {
+            "title": "Brugerkonto ikke gyldig",
+            "message": "Din profil er ikke gyldig. Hvis du mener, dette er en fejl, bedes du kontakte systemadministratoren."
+        },
+        "category": {
+            "address_book": "Kontakter",
+            "tracking": "Sporing",
+            "group_message": "Gruppe-\nbesked",
+            "erp": "ERP",
+            "nolas": "NOLAS",
+            "health_channels": "Kommuner",
+            "roster_status": "Status",
+            "roster_list": "Vagtliste",
+            "duty_schedule": "Vagtplan",
+            "duty_time_history": "Vagttids-\nhistorik",
+            "local_alert": "Lokal Alarm",
+            "local_alert_summary": "Lokal Alarmeringsoversigt",
+            "duty_log": "Vagtlog",
+            "rejected_assignment": "Afvist Opgave",
+            "ambulance": "Ambulance",
+            "intensive_car": "Intensiv Bil",
+            "wake_up_call": "Vækning",
+            "mission_registration": "Opgave\nregistrering",
+            "registration_dk": "Kørsel\nbagvagt",
+            "a2p": "A2P"
+        },
+        "duty_choose_base_dialog": {
+            "title": "Vælg base",
+            "message": "Vælg basen du er tildelt til vagt på, eller vælg en anden",
+            "choose_base": "Vælg base"
+        },
+        "start_duty_picker": {
+            "title": "Overtag eller Vent Vagt",
+            "message": "Vil du overtage eller vente?",
+            "start_duty_option": {
+                "succeed": "Overtag",
+                "wait": "Vent",
+                "waited": "Træt af at vente"
+            }
+        },
+        "consultation_dialog": {
+            "title": "Konsultationsvagt",
+            "message": "Vil du tillade konsultationsvagt?"
+        },
+        "room_picker": {
+            "title": "Vælg rum",
+            "message": "Vælg det rum, du er tildelt til vagt, eller vælg et andet"
+        },
+        "duty_user_dialog": {
+            "title": "Servicebruger",
+            "message": "Vælg bruger for {}"
+        },
+        "duty_options_picker": {
+            "title": "Gå af vagt",
+            "message": "Vil du gå af almindelig vagt eller til passiv vagt?",
+            "special_duty_option": {
+                "can_active_back": "Gå til aktiv vagt",
+                "can_set_passive": "Gå til passiv vagt",
+                "back_passive": "Gå tilbage til passiv vagt",
+                "change_crew": "Skift hold (spesial!)",
+                "off": "Gå af almindelig vagt"
+            }
+        },
+        "change_crew_special_dialog": {
+            "title": "Bytt crew",
+            "message": "Er du sikker på at du vil bytte crew (spesial!)?"
+        },
+        "passive_duty_off_dialog": {
+            "title": "Gå af vagt",
+            "message": "Vælg årsagen til at gå af vagt"
+        },
+        "active_duty_options_dialog": {
+            "title_active": "Gå på aktiv vagt",
+            "title_change_duty": "Skift vagt",
+            "title_passive": "Gå på passiv vagt"
+        },
+        "duty_bases_picker": {
+            "title": "Vælg base"
+        },
+        "accessibility": {
+            "refresh": "Opdater startside",
+            "settings": "Åbn indstillinger",
+            "page": "Gå til side {0} af {1}",
+            "page_current": "Side {0} af {1}, aktiv",
+            "kss_refresh": "Opdater KSS-status"
+        }
+    },
+    "settings": {
+        "title": "Indstillinger",
+        "notifications": "Notifikationer",
+        "calendar": "Kalender",
+        "calendar_footer": "Indstillinger for lokal kalender",
+        "no_calendar_selected": "Ingen kalender valgt",
+        "synchronize_calendar_startup": "Synkroniser",
+        "delete_calendar_events": "Slet begivenheder",
+        "version": "Version {}",
+        "logout": "Log ud",
+        "sleep_registration": "Søvnregistrering",
+        "test_server": "Testserver",
+        "contacts": "Kontakter",
+        "contacts_footer": "Indstillinger for lokale kontakter",
+        "logout_dialog": {
+            "title": "Log ud",
+            "message": "Er du sikker på, at du vil logge ud? Lokale data vil blive slettet."
+        },
+        "developer_mode_dialog": {
+            "title": "Udviklertilstand",
+            "message": "Indtast adgangskoden for at aktivere udviklertilstand.",
+            "hint": "Adgangskode"
+        },
+        "change_user_id_dialog": {
+            "title": "Skift bruger",
+            "message": "Indtast det nye bruger-ID for at skifte konto."
+        },
+        "delete_calendar_events_dialog": {
+            "title": "Slet kalenderbegivenheder",
+            "message": "Er du sikker på, at du vil slette alle kalenderbegivenheder?"
+        },
+        "calendar_permission_dialog": {
+            "title": "Kalendertilladelse",
+            "message": "Du må give adgang til kalenderen for at bruge denne funktionen.",
+            "open_settings": "Åbne indstillinger"
+        },
+        "user_settings": {
+            "system_sms": "Kritiske systemadvarsler via SMS",
+            "extra_duty": "Ekstra beredskab",
+            "frms": "Brug sovemåtte",
+            "sleep_registration": "Brug søvnregistrering",
+            "frms_room": "Spørgsmål ved opstart",
+            "sync_calendar": "Synkroniser",
+            "sync_contacts": "Synkroniser"
+        }
+    },
+    "settings_page": {
+        "accessibility": {
+            "content_label": "Indstillingsliste"
+        }
+    },
+    "security": {
+        "threats_detected": "{} sikkerhedstrusler opdaget",
+        "threats_title": "Sikkerhedstrusler",
+        "detected_threats": "Opdagede trusler",
+        "detected_malware": "Opdagede skadelige programmer",
+        "threat": {
+            "hooks": "Runtime-manipulation af applikationen opdaget",
+            "debug": "Applikationen kører i debug-tilstand",
+            "simulator": "Applikationen kører på en emulator eller simulator",
+            "appIntegrity": "Applikationsintegritet er blevet kompromitteret",
+            "obfuscationIssues": "Kodeobfuskation er blevet manipuleret",
+            "deviceBinding": "Sikkerhedstjek for enhedsbinding fejlede",
+            "unofficialStore": "Applikation installeret fra uofficiel kilde",
+            "privilegedAccess": "Enhed har privilegeret adgang (root/jailbreak)",
+            "secureHardwareNotAvailable": "Sikre hardwarefunktioner ikke tilgængelige",
+            "systemVPN": "Systemomfattende VPN opdaget",
+            "devMode": "Enhed er i udviklertilstand",
+            "adbEnabled": "Android Debug Bridge er aktiveret",
+            "screenshot": "Skærmbilledeforsøg opdaget",
+            "screenRecording": "Skærmoptagelsesforsøg opdaget",
+            "passcode": "Enhedskode/biometrisk sikkerhed ikke indstillet",
+            "deviceId": "Sikkerhedstjek for enheds-ID fejlede"
+        }
+    },
+    "missions": {
+        "title": "Oppdragsregistrering",
+        "mission": "Mission",
+        "base": "Base",
+        "alarm": "Alarm",
+        "location": "Koordinater",
+        "location_title": "Flyt Sted",
+        "location_override_place": "Overstyr sted?",
+        "aircraft": "Luftfartøyid",
+        "vehicle": "Registreringsnummer",
+        "amis": "Amis",
+        "place": "Sted",
+        "start_time": "Starttid",
+        "end_time": "Sluttid",
+        "sar_hrs": "HRS",
+        "sar_hrs_description": "Opgave med HRS nr",
+        "sar_primary": "Primær",
+        "sar_primary_description": "Et eller flere kriterier (under):\n-Redningsteknisk kompetanse er anvendt i (dokumenteres i comments) opgavegennemføringen\n-Gennemført vand/bakke/luftsøg, redningsteknisk tilkomst, sikring og/eller evakuering",
+        "requested_by": "Rekvirent",
+        "accuracy": "Opgaveposition",
+        "rescue_number": "Reddet antal",
+        "update_car": "Oppdaterer opgave til bilopgave?",
+        "update_car_title": "Bilopgave Opdatering",
+        "new_vehicle_label": "Nyt køretøj: ",
+        "current_vehicle_label": "Nuværende køretøj: ",
+        "type": "Mission type",
+        "new_mission": "Ny mission",
+        "unregistered": "Uregisteret",
+        "data_provided_by_nolas": "Data fra NOLAS",
+        "flight_time": "Flyvetid",
+        "mission_type": {
+            "primary": "Primær",
+            "secondary": "Sekundær",
+            "hrs": "HRS",
+            "training": "Træning"
+        },
+        "secondary_mission_type": {
+            "transfer": "Overførsel",
+            "reversal": "Tilbageføring"
+        },
+        "accuracy_type": {
+            "exact": "Nøjagtigt",
+            "unsure": "Usikker",
+            "moving": "Bevægelig"
+        },
+        "low_response_warning": "Responstid er over 15 min.\nEr du sikker på at du vil fortsette?",
+        "mission_duration_warning": "Opgavetid er over 8 timer.\nEr du sikker på at du vil fortsette?",
+        "delete_dialog": {
+            "title": "Slet opgave?",
+            "message": "Opgaven vil ikke længere være tilgængelig for registrering"
+        },
+        "form_report_status": {
+            "local_draft": "Lokal udkast",
+            "draft": "Udkast",
+            "rejected": "Afvist",
+            "submitted": "Sendt ind",
+            "finished": "Færdig",
+            "deleted": "Slettet"
+        },
+        "form_report_failed_to_delete": "Fejl ved sletning af rapporten.\nPrøv venligst igen.",
+        "form_report_delete_confirmation": "Er du sikker på, at du vil slette denne registrering?",
+        "form_report_revert_confirmation": "Vil du slette de seneste ændringer og vende tilbage til den seneste gemte version?",
+        "form_report_deleted": "Registrering slettet",
+        "filter": {
+            "draft": "Pågår",
+            "finished": "Afsluttet",
+            "unregistered": "Uregistreret"
+        },
+        "possible_missions_picker": {
+            "title": "Mulige HRS-missioner",
+            "possible_mission_type": {
+                "hrs": "Skift til HRS",
+                "primary": "Behold som primær"
+            }
+        },
+        "vehicle_selection": {
+            "title": "Vælg køretøj",
+            "message": "Vælg et køretøj til denne bilopdrag:",
+            "change_car": "Skift bil",
+            "continue_with_default": "Fortsæt med {vehicle}"
+        },
+        "new_vehicle_will_be": "Nyt køretøj: {vehicle}",
+        "change_car": "Skift bil",
+        "vehicle_picker": {
+            "title": "Vælg køretøj",
+            "message": "Vælg fra tilgængelige køretøjer:"
+        },
+        "no_vehicles_available": "Ingen køretøjer er tilgængelige til valg."
+    },
+    "mission_registration": {
+        "accessibility": {
+            "results_list": "Missionregistreringsliste",
+            "hcm_list": "Tilgængeligt HCM-mandskab"
+        }
+    },
+    "form": {
+        "report": "Rapport",
+        "form_missing_mandatory_question": "Manglende obligatoriske spørgsmål, besvar venligst for at sende formularen!",
+        "form_send_error": "Fejl ved afsendelse af formularen",
+        "form_not_found": "Formular ikke fundet",
+        "form_no_permission": "Du har ikke tilladelse til at se denne formular",
+        "form_save_success": "Registreringen er gemt på serveren",
+        "form_send_success": "Tilmeldingen er indsendt",
+        "remove_record": "Vil du fjerne {}?",
+        "cancel_form": "Vil du annullere registreringen?",
+        "close_all": "Luk alle",
+        "open_all": "Åbne alle",
+        "sum_total": "({} totalt)",
+        "slider": {
+            "other": "Andet"
+        },
+        "patient": {
+            "all_patients": "Alle patienter",
+            "select_patient": "Vælg patient",
+            "patient_name": "Patient {}",
+            "remove_patient": "Fjern patient",
+            "total_patients": "Totalt antal patienter"
+        },
+        "form_type_picker": {
+            "title": "Register opgave"
+        },
+        "form_action": {
+            "hkp": "HKP",
+            "car": "BIL",
+            "training": "Træning",
+            "update_hcm": "Opdater HCM",
+            "delete": "Slet"
+        },
+        "accessibility": {
+            "previous_section": "Forrige sektion",
+            "next_section": "Næste sektion",
+            "pick_date_hint": "Vælg dato",
+            "pick_time_hint": "Vælg tidspunkt"
+        }
+    },
+    "report": {
+        "sort_by": "Sorter efter",
+        "filter": {
+            "answered_and_mandatory_questions": "Alle spørgsmål",
+            "missing_mandatory_question": "Ubesvarede spørgsmål"
+        }
+    },
+    "registration_dk": {
+        "title": "Kørsel bagvagt",
+        "time_from": "Fra",
+        "time_to": "Til",
+        "base": "Base",
+        "save": "Gem",
+        "invalid_time_range": "Starttidspunktet skal være før sluttidspunktet",
+        "invalid_time_end_now": "Sluttidspunktet skal være før nu",
+        "save_success_dialog": {
+            "title": "Gemt",
+            "message": "Tilmelding er modtaget"
+        },
+        "accessibility": {
+            "date_field": "{0}, valgt {1}"
+        }
+    },
+    "a2p": {
+        "title": "A2P",
+        "crew": "Besætning",
+        "abort": "Annuller",
+        "start_mission": "Start mission",
+        "no_internet_dialog": {
+            "title": "Manglende netværk",
+            "message": "Du kan foretage registreringen og opslå bagefter"
+        },
+        "cancel_mission_dialog": {
+            "title": "Annuller mission",
+            "message": "Er du sikker på, at du vil lukke missionen?"
+        },
+        "mission_already_started_dialog": {
+            "title": "Mission allerede startet",
+            "message": "Du er allerede på en mission. Vil du fortsætte?"
+        },
+        "mission_submitted_dialog": {
+            "title": "Mission indsendt",
+            "message": "Missionen er indsendt"
+        },
+        "flight_time_invalid_dialog": {
+            "title": "Ugyldig flyvetid",
+            "message": "Flyvetiden skal være længere end forrige flyvningstrin"
+        },
+        "flight_offline_dialog": {
+            "title": "Flyvning offline",
+            "message": "Du er offline. Vil du sende det senere?"
+        },
+        "pre_flight": {
+            "title": "Før flyvning",
+            "test_number": "Testnummer",
+            "scenario_number": "Scenario nummer",
+            "lift_mechanism": "Løftemekanisme",
+            "rescue_bag": "Redningspose",
+            "aircraft_config": "Flykonfiguration",
+            "aircraft_weight": "Vægt",
+            "aircraft_fuel": "Brændstof",
+            "local_QNH": "Lokal QNH",
+            "flight": "Flyvning"
+        },
+        "flight": {
+            "title": "Flyvning",
+            "finish": "Afslut",
+            "wind_speed_unit": "Knop",
+            "degree_unit": "Grader",
+            "target_data": {
+                "title": "Måldata",
+                "wind_speed": "Vindhastighed",
+                "wind_direction": "Vindretning",
+                "heading": "Kurs",
+                "outside_air_temperature": "Udendørstemperatur",
+                "flight_level": "Flyvehøjde (1013 hPa)",
+                "precipitation": "Nedbør",
+                "visibility": "Synlighed",
+                "crab_angle": "Crab-vinkel",
+                "baro_altitude_over_target": "Baro-højde over mål"
+            },
+            "rescue_data": {
+                "insertion": "Indsætning",
+                "extraction": "Udtrækning"
+            }
+        },
+        "post_flight": {
+            "title": "Efter flyvning",
+            "flight_report_number": "Flyvningsrapportnummer",
+            "fuel": "Brændstof"
+        },
+        "post_flight_debrief": {
+            "title": "Debrief",
+            "entanglement": "Indvikling",
+            "contact": "Kontakt",
+            "impact": "Stød",
+            "spin": "Spin",
+            "pendulum": "Pendul",
+            "violent_pickup": "Voldsom opsamling",
+            "static": "Statisk",
+            "injury": "Skade",
+            "damage_to_wire": "Skade på wire",
+            "damage_to_rope": "Skade på reb",
+            "damage_to_equipment": "Skade på udstyr",
+            "hoist_overheat": "Vinsj overophedet",
+            "polycon_failure": "Polycon-fejl",
+            "com_failure": "Kommunikationsfejl",
+            "other": "Andet",
+            "aletheia_number": "Aletheia-nummer"
+        },
+        "lift_mechanism": {
+            "hoist": "Hejs",
+            "rope": "Reb"
+        },
+        "flight_step": {
+            "take_off": "Start",
+            "rope_checklist_start": "Rope tjekliste start",
+            "rope_checklist_end": "Rope tjekliste slut",
+            "landing1_intermediate_site": "Landing 1 mellemliggende sted",
+            "take_off_intermediate_site": "Start mellemliggende sted",
+            "wire_out": "Wire ud (HHO)",
+            "hcm_airborne": "HCM i luften (RRO)",
+            "hcm_contact_with_patient": "HCM kontakt med patient",
+            "final_extraction": "Ved endelig utvinning",
+            "hcm_extraction": "HCM udtrækning",
+            "hcm_on_skid": "HCM på ski,tilsluttet",
+            "landing2_intermediate_site": "Landing 2 mellemliggende sted",
+            "ready_for_take_off_to_hospital": "Klar til start til hospitalet"
+        },
+        "precipitation": {
+            "none": "Ingen",
+            "light": "Let",
+            "moderate": "Moderat",
+            "heavy": "Kraftig",
+            "extreme": "Ekstrem"
+        },
+        "weather_visibility": {
+            "poor": "0-50m",
+            "limited": "51-200m",
+            "moderate": "201-500m",
+            "good": "501-1000m",
+            "very_good": "1001-2000m",
+            "excellent": ">2000m"
+        },
+        "flight_abort_reason": {
+            "outside_operation_envelope": "Uden for driftsområde",
+            "technical_issue": "Teknisk problem",
+            "weather": "Meteorologiske forhold",
+            "deemed_too_risky": "Anset for at være for risikabelt",
+            "other": "Andet"
+        },
+        "flight_abort_weather_reason": {
+            "visibility": "Synlighed",
+            "precipitation": "Nedbør",
+            "turbulence": "Turbulens"
+        }
+    },
+    "duty": {
+        "tab_calendar": "Kalender",
+        "tab_duty_list": "Liste",
+        "tab_duty_bases": "Baser",
+        "tab_duty_schedule": "Plan",
+        "available": "Ledig",
+        "week": "Uge",
+        "day": "Dag",
+        "period": "Periode",
+        "name": "Navn",
+        "base": "Base",
+        "duty_type": "Vagttype",
+        "crew": "Crew",
+        "ask_for_vacation": "Be om ferie",
+        "sync_calendar": "Synkroniser kalender",
+        "failed_cancel": "Fejl ved aflysning af vagt",
+        "accessibility": {
+            "more_actions": "Flere vagt-handlinger",
+            "toggle_available": "Skift visning af tilgængelige vagter",
+            "open_filter": "Åbn basefilter",
+            "reset_filters": "Nulstil filtre",
+            "calendar_label": "Vagtplan for {0}",
+            "calendar_day_with_duty": "Den {0} er {1}",
+            "calendar_day_multiple": "Den {0} er {1} vagter planlagt",
+            "calendar_day_without_duty": "Den {0} er ingen vagt planlagt",
+            "calendar_day_unassigned": "Ufordelt vagt",
+            "no_date_selected": "Ingen dato valgt"
+        },
+        "base_filter": {
+            "bases": "Baser",
+            "crew_type": "Crewtype",
+            "users": "Brugere",
+            "base_filter_type": {
+                "all": "Alle + Gratis",
+                "free": "Gratis",
+                "regular": "Alle"
+            }
+        },
+        "holiday": {
+            "title": "Anmod om ferie",
+            "description": "Indtast en forklaring på anmodningen, før den sendes til planlæggeren.",
+            "accessibility": {
+                "comment_field": "Forklar ferieanmodning"
+            }
+        },
+        "change_shift": {
+            "title": "Vagtanmodning",
+            "from": "Fra",
+            "to": "Til",
+            "reason": "Årsag",
+            "details": "Detaljer",
+            "trade_partner": "Byttepartner",
+            "week_formatted": "Uge {}",
+            "shift": "Roster"
+        },
+        "bid": {
+            "title": "Ønske om vagt",
+            "description": "Indtast en forklaring på anmodningen, før den sendes til planlæggeren."
+        },
+        "duty_types": {
+            "regular_duty": "Vanlig vagt",
+            "extra_duty": "Ekstra vagt",
+            "extra_duty_48": "Ekstra vagt 48t",
+            "backup_duty": "Bagvagt",
+            "four_days": "4—dage",
+            "training_days": "Træningsdage",
+            "extra_backup_duty": "Ekstra bagvagt",
+            "instructor_agreement": "Instruktør aftale",
+            "admin_rate": "Administrative rate",
+            "half_rate": "Half rate",
+            "full_rate": "Full rate",
+            "service_duty": "Tjenestevagt",
+            "flight_instruction": "Instruktion Flyoperativt",
+            "rescue_instruction": "Instruktion Redningsteknisk",
+            "absence": "Fravær",
+            "vacation": "Ferie",
+            "on_call_duty": "Udkald vagt"
+        },
+        "duty_actions": {
+            "cancel_change": "Afbryd ændring",
+            "bid": "Be om vagt",
+            "change": "Forespør vagtændring",
+            "select_base": "Kalender for {}",
+            "select_user": "Kalender for {}"
+        },
+        "duty_status": {
+            "desired": "Ønsket",
+            "reported_swap_confirmed": "Meldt vagtbytte - Bekræftet",
+            "reported_swap_pending": "Meldt vagtbytte - Afventer",
+            "reported_swap_rejected": "Meldt vagtbytte - Afvist"
+        }
+    },
+    "contacts": {
+        "address_book": {
+            "title": "Kontakter",
+            "change_base": "Skift base",
+            "category": "Kategori",
+            "subcategories": "Underkategorier",
+            "filter": "Filter",
+            "base": "Base"
+        },
+        "detail_screen": {
+            "info": "Info",
+            "name": "Navn",
+            "landline": "Landlinje",
+            "mobile": "Mobil",
+            "address": "Adresse",
+            "email": "E-mail",
+            "mail": "Post",
+            "call": "Ring",
+            "message": "Besked",
+            "edit": "Rediger",
+            "photo": "Kontaktbillede og plakat",
+            "training": "Uddannelse",
+            "hkp_check": "HKP-Check",
+            "checkout": "Check ud",
+            "approve": "Godkend",
+            "cancel": "Afbryd",
+            "already_approved_training": "er allerede godkendt for træning. Ønsker du at gen-godkende træningen?",
+            "approve_training": "er ikke godkendt for træning endnu. Ønsker du at godkende træningen?",
+            "already_approved_checkout": "er allerede godkendt for helikopter-træning. Ønsker du at gen-godkende helikopter-træningen?",
+            "approve_checkout": "er ikke godkendt for helikopter-træning endnu. Ønsker du at godkende helikopter-træningen?",
+            "share_contact": "Del kontakt",
+            "add_to_contacts": "Tilføj til kontakter",
+            "select_all_fields": "Vælg alle felter",
+            "deselect_all_fields": "Fravælg alle felter",
+            "permission_denied": "Tilladelse til kontakter nægtet",
+            "contact_added_success": "Kontakt tilføjet",
+            "error_adding_contact": "Fejl ved tilføjelse af kontakt",
+            "select_field_to_share": "Vælg venligst mindst ét felt til deling."
+        },
+        "filter_chip": {
+            "all": "Alle",
+            "health": "Sundhed",
+            "flight_operations": "Flyoperationer",
+            "partners": "Samarbejdspartnere",
+            "bases": "Baser",
+            "employees": "Medarbejdere"
+        },
+        "contact_permission_dialog": {
+            "title": "Kontakttilladelse kræves",
+            "message": "Denne app skal bruge adgang til kontakter for at tilføje en kontakt. Aktiver venligst tilladelsen i dine enhedsindstillinger.",
+            "open_settings": "Åbn indstillinger",
+            "cancel": "Annuller"
+        }
+    },
+    "contacts_page": {
+        "accessibility": {
+            "list_label": "Kontaktliste"
+        }
+    },
+    "roster_list": {
+        "title": "Vagtliste",
+        "guard_phone": "Vagttelefon",
+        "area": "Område",
+        "expand_all": "Udvid alle",
+        "collapse_all": "Skjul alle",
+        "cardinal_filter_button": {
+            "south": "Syd",
+            "north": "Nord",
+            "east": "Øst",
+            "west": "Vest",
+            "denmark": "Danmark"
+        },
+        "duty_filter_button": {
+            "base": "Base",
+            "tjv": "TJV",
+            "on_call": "Udkald",
+            "trn_ferry": "TRN/Ferry",
+            "amk": "AMK"
+        },
+        "accessibility": {
+            "list_label": "Vagtliste grupperet efter base"
+        }
+    },
+    "roster_status": {
+        "duty_to_date": "Arbejdstid hidtil i år:",
+        "expand": "Udvid",
+        "collapse": "Skjul"
+    },
+    "roster_duty_time": {
+        "title": "Vagtplan og dutytid",
+        "no_data": "Ingen data tilgængelig",
+        "time": "Tid",
+        "duty_24h": "Duty 24t",
+        "duty_72h": "Duty 72t",
+        "flight_24h": "Flyvning 24t",
+        "flight_48h": "Flyvning 48t",
+        "flight_7d": "Flyvning 7d",
+        "flight_30d": "Flyvning 30d",
+        "predict_24h": "Forudsige 24t",
+        "accessibility": {
+            "list_label": "Vagthistoriksider"
+        }
+    },
+    "roster_log": {
+        "title": "Vagtlog",
+        "hide_filter": "Skjul filter",
+        "base": "Base",
+        "all_bases": "Alle baser",
+        "all_bases_button": "Vis alle baser",
+        "from_date": "Fra dato",
+        "day": "Dag",
+        "show_only_own_assignments": "Vis kun egne tildelinger",
+        "select_base": "Vælg base",
+        "select_date": "Vælg dato",
+        "details_screen": {
+            "title": "Vagtlog detaljer"
+        },
+        "mission_screen": {
+            "title": "Roster Log Mission",
+            "crew": "Crew",
+            "mission": "Mission",
+            "helicopter": "Helikopter"
+        },
+        "crew_roles": {
+            "pilot": "Pilot",
+            "rescue_man": "Redningsmand",
+            "doctor": "Læge"
+        },
+        "accessibility": {
+            "list_label": "Liste over vagtposter",
+            "base_list_label": "Liste over baser"
+        }
+    },
+    "tracking": {
+        "title": "Sporing",
+        "category": {
+            "sms_link": "SMS-Link",
+            "hcp_tracking": "NLA-helikopter",
+            "group_tracking": "Sporingsgruppe"
+        }
+    },
+    "hcp_tracking": {
+        "title": "Helikoptersporing",
+        "hcp_list": "Liste",
+        "map": "Kort",
+        "helicopter": "NLA-Helikopter",
+        "helicopters": "NLA-Helikoptere",
+        "loading": "Vent venligst"
+    },
+    "tracking_helicopter": {
+        "accessibility": {
+            "list": "Helikopterliste"
+        }
+    },
+    "sms_link": {
+        "title": "SMS-link",
+        "info": "Skriv mobilnummer på den person du ønsker der skal modtage sporingslink via SMS. Modtagerens smartphone skal tillade brugen af GPS. Når modtageren har klikket på linket, kan du aflæse positionen i næste billede.",
+        "previous_registration": "Eller vælg en tidligere registrering",
+        "previous_registrations": "Tidligere registreringer",
+        "no_previous_registrations": "Ingen tidligere indlæg endnu",
+        "send_success": "Meddelelsen er blevet logget og sendt.",
+        "enter_mobile_number": "Skriv mobilnummer",
+        "mobile_number": "Mobilnummer",
+        "send_button": "Send",
+        "accessibility": {
+            "mobile_number_field": "Mobilnummer"
+        },
+        "registration_details": {
+            "title": "Tidligere registrering",
+            "coordinates": "Koordinater",
+            "map_position": "Kortposition",
+            "waiting_for_position": "Venter på position",
+            "name": "Navn",
+            "contact": "Kontakt",
+            "registration_time": "Registreret tid",
+            "refresh": "Opdater"
+        }
+    },
+    "group_message": {
+        "menu": {
+            "title": "Gruppebesked",
+            "own_department": "Egen afdeling",
+            "operational_on_call": "Fra operativ vagt",
+            "all_in_department": "Alle i afdelingen",
+            "all_on_duty": "Alle på vagt",
+            "all_at_bagvakt": "Alle i bagvagt",
+            "operative": "Fra Operativ",
+            "department": "Afdeling",
+            "area": "Land",
+            "crew": "Besætning",
+            "sending_method": "Sendemetode",
+            "service_duty": "Tjenestevagt",
+            "duty_status": "Vagttype",
+            "duty": "På",
+            "base": "Base",
+            "bagvakt": "Bagvagt",
+            "filtered_group": "Filtreret gruppe",
+            "sms_to_service_duty": "SMS til tjenestevagt"
+        },
+        "crew": {
+            "all": "Alle",
+            "hcm": "HCM",
+            "pilot": "Piloter",
+            "doctor": "Læger"
+        },
+        "duty": {
+            "all": "Alle",
+            "on": "På",
+            "off": "Af "
+        },
+        "service_duty": {
+            "operational": "Operationsvagt",
+            "technical": "Teknisk vagt",
+            "rescue": "Redningsvagt"
+        },
+        "info": "Du skal have mobildata eller være på WiFi for at kunne sende en gruppemeddelelse. Du vil være afsender og modtager en kvittering via email med en liste på modtagere. Ellers er det muligt at sende en individuel SMS via adressebogen.",
+        "email": "Email",
+        "email_placeholder": "Indtast titel",
+        "sms": "SMS",
+        "send_button": "Send",
+        "all": "Til alle",
+        "norway": "Norge",
+        "denmark": "Danmark",
+        "all_at": "Alle ved",
+        "all_in": "Alle i",
+        "sms_success": "Besked sendt med succes",
+        "sending_error": "Fejl ved sending af melding",
+        "email_success": "E-mail sendt med succes",
+        "email_error": "Fejl ved afsendelse af e-mail",
+        "accessibility": {
+            "subject_field": "Emne",
+            "message_field": "Beskedtekst"
+        }
+    },
+    "group_tracking": {
+        "title": "Sporingsgrupper",
+        "info": "Vælg gruppe der skal spores",
+        "no_group": "Ingen sporingsgruppe eksisterer",
+        "notice": "Bemærk",
+        "notice_message": "Denne funktion er endnu ikke implementeret.",
+        "details": {
+            "waiting_coordinates": "Venter på koordinater",
+            "coordinates_received": "Koordinater modtaget",
+            "waiting_tracking_info": "Venter på sporingsinformation. Det tjekkes automatisk hvert 10. sekund",
+            "refresh_button": "Opfrisk",
+            "show_all_button": "Vis alle på kort"
+        }
+    },
+    "nolas": {
+        "title": "NOLAS",
+        "category": {
+            "my_page": "NOLAS My Page",
+            "message_center": "Meddelelses-\ncenter"
+        },
+        "my_page": {
+            "title": "NOLAS My Page",
+            "section_header": "Forfaldsdatoer",
+            "done_button": "Udført",
+            "done_dialog_title": "Udført træning",
+            "register_button": "Register",
+            "no_duties": "Ingen pligter til rådighed"
+        },
+        "message_center": {
+            "title": "Meddelelsescenter",
+            "details_title": "Meddelelsesdetaljer",
+            "nolas": "NOLAS Meddelelsescenter",
+            "duties": "Vagter",
+            "messages": "Meddelelser",
+            "read_and_sign": "Read and sign",
+            "sign": "Sign",
+            "sign_success": "Melding er underskrevet",
+            "message_sent": "Melding sendt",
+            "created": "Oprettet",
+            "no_messages": "Ingen meldinger tilgængelig",
+            "read": "Læst"
+        },
+        "duties_details": {
+            "open_in_browser": "Åbne i browser",
+            "question": "Er du interessert?",
+            "placeholder": "Besked til planlæggeren",
+            "no": "Nei",
+            "yes": "Ja",
+            "interested": "Svar sendt: Interesse noteret!",
+            "not_interested": "Svar sendt: Ikke interesseret"
+        },
+        "dialog": {
+            "title": "Registret trening",
+            "success": "Vagten er registreret med succes",
+            "fail": "Kunne ikke registrere duty"
+        }
+    },
+    "nolas_my_page": {
+        "accessibility": {
+            "list_label": "NOLAS Min side-liste"
+        }
+    },
+    "nolas_message_center": {
+        "accessibility": {
+            "list_label": "Beskedliste"
+        }
+    },
+    "sleep_log": {
+        "title": "Søvnighed",
+        "predicted_period": "Tænkt periode",
+        "new_log": "Ny log",
+        "edit_log": "Rediger",
+        "delete_log": "Slett",
+        "merge_title": "Slå sammen",
+        "create": "Opprett",
+        "kss_scale": "KSS skala",
+        "low_kss": "Lav KSS",
+        "moderate_kss": "Moderat KSS",
+        "high_kss": "Høj KSS",
+        "very_high_kss": "Meget høj KSS",
+        "hours": "timer",
+        "minutes": "minutter",
+        "and": "og",
+        "future_prediction": "Fremtidig søvnperiode",
+        "menu": {
+            "now_description": "KSS\n(nu)",
+            "last_sleep_description": "Sidste søvnperiode \nt.o.m kl",
+            "last_sleep_subtitle": "Inkl fremtidig søvn",
+            "last_sleep_updated": "KSS opdateret \nkl",
+            "2h_description": "KSS\n(+2t)",
+            "4h_description": "KSS\n(+4t)"
+        },
+        "tabs": {
+            "log": "Logg",
+            "chart": "Graf",
+            "self_assessment": "Selvvurdering",
+            "info": "Info"
+        },
+        "dialog": {
+            "invalid_date_title": "Ugyldig dato",
+            "from_date": "Legg inn tidspunktet du startet søvnperioden",
+            "from_date_warning": "FRA tidspunkt må være før TIL tidspunkt",
+            "to_date": "Læg ind tidspunktet du sov til",
+            "to_date_warning": "Søvnperiode kan ikke være 0 minutter",
+            "overlapped_sleep_period": "Overlappet søvnperiode",
+            "overlapped_warning": "Har overlappet med:",
+            "change_entry": "Forandring periode",
+            "delete_entry_title": "Slet logpost",
+            "delete_log_message": "Er du sikker på at du vil slette soveloggen? (Denne handlingen kan ikke angres)",
+            "merge_entry": "Slå sammen logopføring",
+            "merge_logs": "Er du sikker på at du vil slå sammen de valgte oppføringene? (denne handlingen kan ikke angres i appen)",
+            "duration_12_hours_title": "Lang søvnperiode",
+            "duration_12_hours": "Vil du gemme en søvnperiode på mere end 12 timer?",
+            "duration_24_hours_title": "For lang søvnperiode",
+            "duration_24_hours": "Søvnperioden er for lang, ret perioden"
+        },
+        "accessibility": {
+            "back_home": "Tilbage til Hjem"
+        }
+    },
+    "emergency": {
+        "menu": {
+            "title": "ERP",
+            "warning": "Nødadvarsel",
+            "close_base": "Luk base"
+        },
+        "initiate": {
+            "title": "Beredskabsplan",
+            "no_plan": "Ingen nødplan aktiveret",
+            "plan": "Aktiver beredskabsplan",
+            "description": "På næste side skal du give en kort beskrivelse af situationen. SMS med svarmuligheder sendes derefter til akut personale.",
+            "info_text": "Mød op på hovedkontoret inden for en time. Svar JA hvis du kan komme, svar NEJ hvis du ikke kan. Hvis du deltager i CMC via Teams, så svar JA, deltag via Teams."
+        },
+        "close_base": {
+            "dialog_title": "Hele crewet blir tatt av vakt",
+            "no_duty": "Ingen på vagt",
+            "accessibility": {
+                "location_filter_list": "Filtrer baser efter område",
+                "duty_filter_list": "Filtrer baser efter vagttype"
+            }
+        },
+        "initiate_details": {
+            "title": "Implementere beredskabsplan",
+            "description": "Skriv besked om situationen",
+            "description_text": "Tekst som lægges til sidst i SMS:",
+            "hint_text": "Indtast besked",
+            "new_message": "Nødplan - ny melding",
+            "new_message_button": "Ny melding",
+            "no_messages": "Ingen beskeder endnu",
+            "unknown_user": "Ukendt bruger",
+            "unknown_group": "Ukendt gruppe",
+            "send_title": "Melding sendt",
+            "send_message": "Melding er sendt til akut personale",
+            "send_message_backup_title": "Send til backup?",
+            "backup_alert": "Vil du varsle backup-personel om krisen?",
+            "send_message_backup_confirmation": "Melding er nu sendt til backup-crew.",
+            "send_warning_backup_team": "Send varsel til backup-crew",
+            "emergency_readiness": "Nødberedskab",
+            "messages": "Meldinger"
+        }
+    },
+    "health_channels": {
+        "title": "Kommuner",
+        "search_municipalities": "Søg kommuner",
+        "sort_by_order": "Sorter efter rækkefølge",
+        "sort_by_position": "Sorter efter position",
+        "accessibility": {
+            "back_home": "Tilbage til Hjem",
+            "open_filter": "Åbn filtermenuen",
+            "results_list": "Kommuner og standard sundhedskanaler",
+            "list_item": "{0}. Standardkanal {1}"
+        }
+    }
+}
